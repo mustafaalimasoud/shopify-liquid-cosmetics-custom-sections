@@ -1,0 +1,12 @@
+# 🛍️ Shopify Liquid Custom Sections for Cosmetics & Pharma
+
+A collection of optimized, lightweight Shopify Liquid sections and snippets tailored specifically for high-converting Cosmetics and Pharmaceutical e-commerce stores.
+
+## 🚀 Optimized Sections Included
+- **Medical Ingredients Accordion:** SEO-friendly, schema-optimized dynamic component.
+- **Skin-Type / Routine Selector:** Highly performant native JavaScript selector without heavy jQuery dependencies.
+- **GCC Payment Badges Section:** Integrated layouts featuring regional gateways (Tabby, Tamara, Fawry, Paymob).
+
+## 🛠️ Performance Principles
+- Zero Technical Debt: Strict native liquid, vanilla JavaScript, and pure CSS.
+- Optimized for maximum Shopify Speed Score.
